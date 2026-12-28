@@ -1,7 +1,7 @@
 {
-    "version": "1.9.0",
-    "url": "https://github.com/BillAgentByGV/BillAgentByGV.github.io/releases/download/v1.9.0/BillingAgent_Setup_v1.9.0.exe",
-    "sha256": "eee3122482556987e5fa7a3757a28d9b2acae5c7ad8d1eb6c9017b5d75d32d46",
-    "notes": "Pendientes en una sola lista: lo que decides una vez no se vuelve a preguntar. Sucursales: pon a cada correo su sucursal y elige un solo libro o uno por sucursal, para compras y retenciones. Si un libro est\u00e1 abierto en Excel, el programa te avisa y no deja libros a medias. Tus datos y documentos permanecen intactos.",
-    "published": "2026-12-28"
+    "version": "1.8.0",
+    "url": "https://github.com/BillAgentByGV/BillAgentByGV.github.io/releases/download/v1.8.0/BillingAgent_Setup_v1.8.0.exe",
+    "sha256": "fd97e09ac4f23672bec412b51cdf91ec1290b29bb068654c4c33b502ef4c6db3",
+    "notes": "Nuevo lector de documentos: separa solo lo que no es factura (recibos, cartas, estados de cuenta) y lo deja a la vista sin pedirte decisi\u00f3n. Si una factura electr\u00f3nica viene con datos extra del proveedor, se confirma con Hacienda y entra sola. Los avisos de factura por correo sin archivo se verifican en Hacienda. Tus datos y documentos permanecen intactos.",
+    "published": "2026-10-26"
 }
