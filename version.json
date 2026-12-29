@@ -1,7 +1,7 @@
 {
-    "version": "1.9.0",
-    "url": "https://github.com/BillAgentByGV/BillAgentByGV.github.io/releases/download/v1.9.0/BillingAgent_Setup_v1.9.0.exe",
-    "sha256": "eee3122482556987e5fa7a3757a28d9b2acae5c7ad8d1eb6c9017b5d75d32d46",
-    "notes": "Pendientes en una sola lista: lo que decides una vez no se vuelve a preguntar. Sucursales: pon a cada correo su sucursal y elige un solo libro o uno por sucursal, para compras y retenciones. Si un libro est\u00e1 abierto en Excel, el programa te avisa y no deja libros a medias. Tus datos y documentos permanecen intactos.",
-    "published": "2026-12-28"
+    "version": "1.7.5",
+    "url": "https://github.com/BillAgentByGV/BillAgentByGV.github.io/releases/download/v1.7.5/BillingAgent_Setup_v1.7.5.exe",
+    "sha256": "6d8f3bf6da8e4d3f9ed55a890b829555d99e65a990bac18ee3c95c34b90eac8a",
+    "notes": "Versi\u00f3n estable disponible para instalaci\u00f3n.",
+    "published": "2026-10-05"
 }
