@@ -1,7 +1,7 @@
 {
-    "version": "1.7.5",
-    "url": "https://github.com/BillAgentByGV/BillAgentByGV.github.io/releases/download/v1.7.5/BillingAgent_Setup_v1.7.5.exe",
-    "sha256": "6d8f3bf6da8e4d3f9ed55a890b829555d99e65a990bac18ee3c95c34b90eac8a",
-    "notes": "Versi\u00f3n estable disponible para instalaci\u00f3n.",
-    "published": "2026-10-05"
+    "version": "1.9.2",
+    "url": "https://github.com/BillAgentByGV/BillAgentByGV.github.io/releases/download/v1.9.2/BillingAgent_Setup_v1.9.2.exe",
+    "sha256": "b5f21e5a9a59ab100344f4daeea1f24f8f308b2a388bdb4a2d8725e75d241234",
+    "notes": "Corrige la ca\u00edda al actualizar el libro. \"Listo para declarar\" solo aparece si es verdad, y lo que no se pudo procesar se avisa en Pendientes. Los meses abiertos se vuelven a procesar una vez.",
+    "published": "2026-12-31"
 }
